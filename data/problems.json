@@ -666,7 +666,7 @@
     "difficulty": "Medium",
     "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
     "neetcode150": true,
-    "submissionSlug": null,
+    "submissionSlug": "kth-largest-element-in-an-array",
     "patternFolder": "patterns/09-heap-priority-queue"
   },
   {

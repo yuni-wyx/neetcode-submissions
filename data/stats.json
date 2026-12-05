@@ -1,8 +1,8 @@
 {
   "catalogTotal": 150,
-  "catalogCovered": 63,
-  "syncedFiles": 107,
-  "syncedSlugs": 64,
+  "catalogCovered": 64,
+  "syncedFiles": 108,
+  "syncedSlugs": 65,
   "unmappedSlugs": [
     "kth-largest-integer-in-a-stream"
   ],
@@ -58,8 +58,8 @@
     {
       "category": "Heap / Priority Queue",
       "total": 7,
-      "covered": 2,
-      "submissions": 3
+      "covered": 3,
+      "submissions": 4
     },
     {
       "category": "Backtracking",
