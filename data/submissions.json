@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "2ceb74d071577003c5ee94cfc0148105d2d5119a",
-  "sourceHeadTimestamp": "2026-11-20T00:14:04-07:00",
-  "uniqueProblems": 62,
-  "submissionCount": 104,
+  "sourceCommit": "2ca311a768f01052990eb4f4d94cdf692d111153",
+  "sourceHeadTimestamp": "2026-12-04T19:29:58-07:00",
+  "uniqueProblems": 63,
+  "submissionCount": 105,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -494,6 +494,19 @@
           "blobSha": "2ef91fc2008ebe721687b7db4bfa22676f6ca271",
           "syncCommit": "82482d93bf3d36a62812e1d755e679ba503ce333",
           "syncedAt": "2026-10-21T20:39:13Z"
+        }
+      ]
+    },
+    {
+      "slug": "last-stone-weight",
+      "submissionCount": 1,
+      "submissions": [
+        {
+          "path": "Data Structures & Algorithms/last-stone-weight/submission-1.py",
+          "language": "py",
+          "blobSha": "55161001d18f5f95989a2c03ff64ef488133b134",
+          "syncCommit": "2ca311a768f01052990eb4f4d94cdf692d111153",
+          "syncedAt": "2026-12-04T19:29:58-07:00"
         }
       ]
     },

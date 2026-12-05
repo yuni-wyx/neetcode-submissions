@@ -646,7 +646,7 @@
     "difficulty": "Easy",
     "url": "https://leetcode.com/problems/last-stone-weight/",
     "neetcode150": true,
-    "submissionSlug": null,
+    "submissionSlug": "last-stone-weight",
     "patternFolder": "patterns/09-heap-priority-queue"
   },
   {
