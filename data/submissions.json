@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "87586a9db203620ce0ed842c3b041abd71ec6025",
-  "sourceHeadTimestamp": "2026-12-04T20:08:01-07:00",
+  "sourceCommit": "d6d27db7f51aaab778380edc486047886c994cc5",
+  "sourceHeadTimestamp": "2026-12-04T20:14:20-07:00",
   "uniqueProblems": 64,
-  "submissionCount": 106,
+  "submissionCount": 107,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -446,7 +446,7 @@
     },
     {
       "slug": "k-closest-points-to-origin",
-      "submissionCount": 1,
+      "submissionCount": 2,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/k-closest-points-to-origin/submission-0.py",
@@ -454,6 +454,13 @@
           "blobSha": "f40d24cba1038ea346bfd78ed9ad1d9842f53932",
           "syncCommit": "87586a9db203620ce0ed842c3b041abd71ec6025",
           "syncedAt": "2026-12-04T20:08:01-07:00"
+        },
+        {
+          "path": "Data Structures & Algorithms/k-closest-points-to-origin/submission-1.py",
+          "language": "py",
+          "blobSha": "9b2975547bf7f8fff9c1076196058153ca23baf1",
+          "syncCommit": "d6d27db7f51aaab778380edc486047886c994cc5",
+          "syncedAt": "2026-12-04T20:14:20-07:00"
         }
       ]
     },
