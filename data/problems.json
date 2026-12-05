@@ -656,7 +656,7 @@
     "difficulty": "Medium",
     "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
     "neetcode150": true,
-    "submissionSlug": null,
+    "submissionSlug": "k-closest-points-to-origin",
     "patternFolder": "patterns/09-heap-priority-queue"
   },
   {
