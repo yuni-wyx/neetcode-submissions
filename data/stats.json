@@ -1,10 +1,11 @@
 {
   "catalogTotal": 150,
   "catalogCovered": 64,
-  "syncedFiles": 108,
-  "syncedSlugs": 65,
+  "syncedFiles": 109,
+  "syncedSlugs": 66,
   "unmappedSlugs": [
-    "kth-largest-integer-in-a-stream"
+    "kth-largest-integer-in-a-stream",
+    "task-scheduling"
   ],
   "categories": [
     {
