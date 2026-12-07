@@ -1,9 +1,10 @@
 {
   "catalogTotal": 150,
   "catalogCovered": 64,
-  "syncedFiles": 109,
-  "syncedSlugs": 66,
+  "syncedFiles": 110,
+  "syncedSlugs": 67,
   "unmappedSlugs": [
+    "design-twitter-feed",
     "kth-largest-integer-in-a-stream",
     "task-scheduling"
   ],
