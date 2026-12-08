@@ -81,7 +81,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 
 <!-- tracker-stats:start -->
 
-**64/150 catalog problems · 113 synced files · 68 synced slugs**
+**64/150 catalog problems · 114 synced files · 68 synced slugs**
 
 | Category | Covered | Submissions |
 |---|---:|---:|
