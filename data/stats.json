@@ -1,7 +1,7 @@
 {
   "catalogTotal": 150,
   "catalogCovered": 65,
-  "syncedFiles": 116,
+  "syncedFiles": 117,
   "syncedSlugs": 69,
   "unmappedSlugs": [
     "design-twitter-feed",
@@ -68,7 +68,7 @@
       "category": "Backtracking",
       "total": 9,
       "covered": 1,
-      "submissions": 1
+      "submissions": 2
     },
     {
       "category": "Graphs",
