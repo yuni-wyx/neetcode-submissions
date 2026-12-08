@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "7cfa452e40a7b39ed534c3cea43944a117c39c48",
-  "sourceHeadTimestamp": "2026-12-07T21:30:22-07:00",
+  "sourceCommit": "9965c605c1448f7c369a335ae1a00ba398aee32d",
+  "sourceHeadTimestamp": "2026-12-07T21:30:33-07:00",
   "uniqueProblems": 68,
-  "submissionCount": 112,
+  "submissionCount": 113,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -360,7 +360,7 @@
     },
     {
       "slug": "find-median-in-a-data-stream",
-      "submissionCount": 1,
+      "submissionCount": 2,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/find-median-in-a-data-stream/submission-2.py",
@@ -368,6 +368,13 @@
           "blobSha": "7f55a93d1aa6b7d75589ed223f1a9426c2468364",
           "syncCommit": "7cfa452e40a7b39ed534c3cea43944a117c39c48",
           "syncedAt": "2026-12-07T21:30:22-07:00"
+        },
+        {
+          "path": "Data Structures & Algorithms/find-median-in-a-data-stream/submission-3.py",
+          "language": "py",
+          "blobSha": "d561c180be49e087bbffce75a2041ffbb60635fe",
+          "syncCommit": "9965c605c1448f7c369a335ae1a00ba398aee32d",
+          "syncedAt": "2026-12-07T21:30:33-07:00"
         }
       ]
     },
