@@ -1,8 +1,8 @@
 {
   "catalogTotal": 150,
-  "catalogCovered": 64,
-  "syncedFiles": 115,
-  "syncedSlugs": 68,
+  "catalogCovered": 65,
+  "syncedFiles": 116,
+  "syncedSlugs": 69,
   "unmappedSlugs": [
     "design-twitter-feed",
     "find-median-in-a-data-stream",
@@ -67,8 +67,8 @@
     {
       "category": "Backtracking",
       "total": 9,
-      "covered": 0,
-      "submissions": 0
+      "covered": 1,
+      "submissions": 1
     },
     {
       "category": "Graphs",

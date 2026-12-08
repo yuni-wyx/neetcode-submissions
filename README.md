@@ -81,7 +81,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 
 <!-- tracker-stats:start -->
 
-**64/150 catalog problems · 115 synced files · 68 synced slugs**
+**65/150 catalog problems · 116 synced files · 69 synced slugs**
 
 | Category | Covered | Submissions |
 |---|---:|---:|
@@ -94,7 +94,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Trees | 15/15 | 27 |
 | Tries | 0/3 | 0 |
 | Heap / Priority Queue | 3/7 | 4 |
-| Backtracking | 0/9 | 0 |
+| Backtracking | 1/9 | 1 |
 | Graphs | 0/13 | 0 |
 | Advanced Graphs | 0/6 | 0 |
 | 1-D Dynamic Programming | 2/12 | 2 |

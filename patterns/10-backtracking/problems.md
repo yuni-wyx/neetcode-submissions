@@ -1,10 +1,10 @@
-# Backtracking — 0/9 synced
+# Backtracking — 1/9 synced
 
 Practice counts are documented sessions only; historical totals are unknown. Familiarity comes from assessments.
 
 | LC | Problem | Difficulty | Synced files | Documented practice | Familiarity |
 |---|---|---|---:|---:|---|
-| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | 0 | 0 | — |
+| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [1](../../Data%20Structures%20%26%20Algorithms/subsets) | 0 | — |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | 0 | 0 | — |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | 0 | 0 | — |
 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | 0 | 0 | — |
