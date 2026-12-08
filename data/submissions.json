@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "2dc926d1c3524f3ca8097fa7dc0d7676cfc3c018",
-  "sourceHeadTimestamp": "2026-12-06T17:47:42-07:00",
+  "sourceCommit": "ded9ea6af3c4b15cc654357aca430913ad1e00ce",
+  "sourceHeadTimestamp": "2026-12-07T21:15:04-07:00",
   "uniqueProblems": 67,
-  "submissionCount": 110,
+  "submissionCount": 111,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -260,7 +260,7 @@
     },
     {
       "slug": "design-twitter-feed",
-      "submissionCount": 1,
+      "submissionCount": 2,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/design-twitter-feed/submission-0.py",
@@ -268,6 +268,13 @@
           "blobSha": "d9b9ca955b4f0efc0f85a600daa5c9a5ba501df3",
           "syncCommit": "2dc926d1c3524f3ca8097fa7dc0d7676cfc3c018",
           "syncedAt": "2026-12-06T17:47:42-07:00"
+        },
+        {
+          "path": "Data Structures & Algorithms/design-twitter-feed/submission-1.py",
+          "language": "py",
+          "blobSha": "3e8b574c7766153f1b67d3bd741e11c312eb820b",
+          "syncCommit": "ded9ea6af3c4b15cc654357aca430913ad1e00ce",
+          "syncedAt": "2026-12-07T21:15:04-07:00"
         }
       ]
     },
