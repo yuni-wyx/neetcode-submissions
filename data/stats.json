@@ -1,9 +1,10 @@
 {
   "catalogTotal": 150,
   "catalogCovered": 65,
-  "syncedFiles": 117,
-  "syncedSlugs": 69,
+  "syncedFiles": 118,
+  "syncedSlugs": 70,
   "unmappedSlugs": [
+    "combination-target-sum",
     "design-twitter-feed",
     "find-median-in-a-data-stream",
     "kth-largest-integer-in-a-stream",
