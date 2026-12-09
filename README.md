@@ -81,14 +81,14 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 
 <!-- tracker-stats:start -->
 
-**67/150 catalog problems · 124 synced files · 73 synced slugs**
+**67/150 catalog problems · 125 synced files · 73 synced slugs**
 
 | Category | Covered | Submissions |
 |---|---:|---:|
 | Arrays & Hashing | 9/9 | 14 |
 | Two Pointers | 5/5 | 11 |
 | Sliding Window | 6/6 | 11 |
-| Stack | 7/7 | 14 |
+| Stack | 7/7 | 15 |
 | Binary Search | 6/7 | 9 |
 | Linked List | 11/11 | 15 |
 | Trees | 15/15 | 27 |
