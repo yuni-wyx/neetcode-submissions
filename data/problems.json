@@ -736,7 +736,7 @@
     "difficulty": "Medium",
     "url": "https://leetcode.com/problems/subsets-ii/",
     "neetcode150": true,
-    "submissionSlug": null,
+    "submissionSlug": "subsets-ii",
     "patternFolder": "patterns/10-backtracking"
   },
   {
