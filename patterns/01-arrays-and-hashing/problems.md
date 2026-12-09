@@ -6,7 +6,7 @@ Practice counts are documented sessions only; historical totals are unknown. Fam
 |---|---|---|---:|---:|---|
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [6](../../Data%20Structures%20%26%20Algorithms/duplicate-integer) | 0 | — |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [2](../../Data%20Structures%20%26%20Algorithms/is-anagram) | 0 | — |
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [2](../../Data%20Structures%20%26%20Algorithms/two-integer-sum) | 0 | — |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [3](../../Data%20Structures%20%26%20Algorithms/two-integer-sum) | 0 | — |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [1](../../Data%20Structures%20%26%20Algorithms/anagram-groups) | 0 | — |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [2](../../Data%20Structures%20%26%20Algorithms/top-k-elements-in-list) | 1 | — |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [2](../../Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self) | 0 | — |
