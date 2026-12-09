@@ -726,7 +726,7 @@
     "difficulty": "Medium",
     "url": "https://leetcode.com/problems/permutations/",
     "neetcode150": true,
-    "submissionSlug": null,
+    "submissionSlug": "permutations",
     "patternFolder": "patterns/10-backtracking"
   },
   {
