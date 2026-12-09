@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "6ddbbd011afeb94a4334e902eb0a09a8bd4fe98e",
-  "sourceHeadTimestamp": "2026-12-08T20:18:17-07:00",
+  "sourceCommit": "efcac7542a4708e574a5cf1d9be6a0380b76e36a",
+  "sourceHeadTimestamp": "2026-12-08T20:21:42-07:00",
   "uniqueProblems": 73,
-  "submissionCount": 130,
+  "submissionCount": 131,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -535,7 +535,7 @@
     },
     {
       "slug": "is-anagram",
-      "submissionCount": 1,
+      "submissionCount": 2,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/is-anagram/submission-0.py",
@@ -543,6 +543,13 @@
           "blobSha": "9dd9954da4dea0ea2225d8d7c41a244df7264738",
           "syncCommit": "82482d93bf3d36a62812e1d755e679ba503ce333",
           "syncedAt": "2026-10-21T20:39:13Z"
+        },
+        {
+          "path": "Data Structures & Algorithms/is-anagram/submission-1.py",
+          "language": "py",
+          "blobSha": "da062ddeb3e734f1ddb456867d9b57e2ba8b4226",
+          "syncCommit": "efcac7542a4708e574a5cf1d9be6a0380b76e36a",
+          "syncedAt": "2026-12-08T20:21:42-07:00"
         }
       ]
     },
