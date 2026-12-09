@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "744a7023265e0012041eabf33c92bce932efbd06",
-  "sourceHeadTimestamp": "2026-12-08T17:17:41-07:00",
+  "sourceCommit": "7aad2b6cb137aba46da6c09da8d499a8fe508fa4",
+  "sourceHeadTimestamp": "2026-12-08T17:30:28-07:00",
   "uniqueProblems": 72,
-  "submissionCount": 120,
+  "submissionCount": 121,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -863,7 +863,7 @@
     },
     {
       "slug": "permutations",
-      "submissionCount": 1,
+      "submissionCount": 2,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/permutations/submission-0.py",
@@ -871,6 +871,13 @@
           "blobSha": "1a6118c2d463ff638a43f16d56d583e00c087a63",
           "syncCommit": "744a7023265e0012041eabf33c92bce932efbd06",
           "syncedAt": "2026-12-08T17:17:41-07:00"
+        },
+        {
+          "path": "Data Structures & Algorithms/permutations/submission-1.py",
+          "language": "py",
+          "blobSha": "ec7a8222992f1dfe305b3acfdfa460b19df0df39",
+          "syncCommit": "7aad2b6cb137aba46da6c09da8d499a8fe508fa4",
+          "syncedAt": "2026-12-08T17:30:28-07:00"
         }
       ]
     },

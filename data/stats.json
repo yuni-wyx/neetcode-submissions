@@ -1,7 +1,7 @@
 {
   "catalogTotal": 150,
   "catalogCovered": 66,
-  "syncedFiles": 120,
+  "syncedFiles": 121,
   "syncedSlugs": 72,
   "unmappedSlugs": [
     "combination-target-sum",
@@ -70,7 +70,7 @@
       "category": "Backtracking",
       "total": 9,
       "covered": 2,
-      "submissions": 3
+      "submissions": 4
     },
     {
       "category": "Graphs",
