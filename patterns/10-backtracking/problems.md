@@ -4,7 +4,7 @@ Practice counts are documented sessions only; historical totals are unknown. Fam
 
 | LC | Problem | Difficulty | Synced files | Documented practice | Familiarity |
 |---|---|---|---:|---:|---|
-| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [2](../../Data%20Structures%20%26%20Algorithms/subsets) | 0 | — |
+| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [3](../../Data%20Structures%20%26%20Algorithms/subsets) | 0 | — |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | 0 | 0 | — |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | [2](../../Data%20Structures%20%26%20Algorithms/permutations) | 0 | — |
 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | [1](../../Data%20Structures%20%26%20Algorithms/subsets-ii) | 0 | — |
