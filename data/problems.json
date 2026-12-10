@@ -766,7 +766,7 @@
     "difficulty": "Medium",
     "url": "https://leetcode.com/problems/palindrome-partitioning/",
     "neetcode150": true,
-    "submissionSlug": null,
+    "submissionSlug": "palindrome-partitioning",
     "patternFolder": "patterns/10-backtracking"
   },
   {

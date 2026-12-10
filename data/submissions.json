@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "d9f04d9ea2bdb8e47cddfdb846e0ed41552e0b09",
-  "sourceHeadTimestamp": "2026-12-09T19:29:00-07:00",
-  "uniqueProblems": 74,
-  "submissionCount": 134,
+  "sourceCommit": "cd2c9a3583ac24d0d6f3cb892054ddf4bf439515",
+  "sourceHeadTimestamp": "2026-12-09T21:44:27-07:00",
+  "uniqueProblems": 75,
+  "submissionCount": 135,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -887,6 +887,19 @@
           "blobSha": "290b7ca16368175c35d1cdd5f1d540bf714a75ce",
           "syncCommit": "82482d93bf3d36a62812e1d755e679ba503ce333",
           "syncedAt": "2026-10-21T20:39:13Z"
+        }
+      ]
+    },
+    {
+      "slug": "palindrome-partitioning",
+      "submissionCount": 1,
+      "submissions": [
+        {
+          "path": "Data Structures & Algorithms/palindrome-partitioning/submission-0.py",
+          "language": "py",
+          "blobSha": "4d66764cd95bb7f529e87a9b1f6925646550af80",
+          "syncCommit": "cd2c9a3583ac24d0d6f3cb892054ddf4bf439515",
+          "syncedAt": "2026-12-09T21:44:27-07:00"
         }
       ]
     },
