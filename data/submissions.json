@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "4dbad7e3d18391adb626f0f22c96d94f49af7359",
-  "sourceHeadTimestamp": "2026-12-09T22:34:36-07:00",
+  "sourceCommit": "39be36242be215ca09ce1cc1258beefc9008784b",
+  "sourceHeadTimestamp": "2026-12-09T22:37:51-07:00",
   "uniqueProblems": 76,
-  "submissionCount": 137,
+  "submissionCount": 138,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -1130,7 +1130,7 @@
     },
     {
       "slug": "string-encode-and-decode",
-      "submissionCount": 2,
+      "submissionCount": 3,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/string-encode-and-decode/submission-3.py",
@@ -1145,6 +1145,13 @@
           "blobSha": "82b0b32cb07111c557ea1d96c19fa2f87e451bdc",
           "syncCommit": "4dbad7e3d18391adb626f0f22c96d94f49af7359",
           "syncedAt": "2026-12-09T22:34:36-07:00"
+        },
+        {
+          "path": "Data Structures & Algorithms/string-encode-and-decode/submission-5.py",
+          "language": "py",
+          "blobSha": "bae89299de4ed11c805471a30d6b3590679b289f",
+          "syncCommit": "39be36242be215ca09ce1cc1258beefc9008784b",
+          "syncedAt": "2026-12-09T22:37:51-07:00"
         }
       ]
     },

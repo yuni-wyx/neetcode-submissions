@@ -1,7 +1,7 @@
 {
   "catalogTotal": 150,
   "catalogCovered": 68,
-  "syncedFiles": 137,
+  "syncedFiles": 138,
   "syncedSlugs": 76,
   "unmappedSlugs": [
     "combination-target-sum",
@@ -18,7 +18,7 @@
       "category": "Arrays & Hashing",
       "total": 9,
       "covered": 9,
-      "submissions": 23
+      "submissions": 24
     },
     {
       "category": "Two Pointers",
