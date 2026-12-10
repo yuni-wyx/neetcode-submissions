@@ -81,7 +81,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 
 <!-- tracker-stats:start -->
 
-**67/150 catalog problems · 133 synced files · 73 synced slugs**
+**67/150 catalog problems · 134 synced files · 74 synced slugs**
 
 | Category | Covered | Submissions |
 |---|---:|---:|
@@ -104,6 +104,6 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Math & Geometry | 0/8 | 0 |
 | Bit Manipulation | 0/7 | 0 |
 
-Unmapped slugs: combination-target-sum, combination-target-sum-ii, design-twitter-feed, find-median-in-a-data-stream, kth-largest-integer-in-a-stream, task-scheduling
+Unmapped slugs: combination-target-sum, combination-target-sum-ii, design-twitter-feed, find-median-in-a-data-stream, kth-largest-integer-in-a-stream, search-for-word, task-scheduling
 
 <!-- tracker-stats:end -->

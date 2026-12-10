@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "6d2c9390f49e457c0f1477046fea8488d9addc18",
-  "sourceHeadTimestamp": "2026-12-08T21:33:04-07:00",
-  "uniqueProblems": 73,
-  "submissionCount": 133,
+  "sourceCommit": "d9f04d9ea2bdb8e47cddfdb846e0ed41552e0b09",
+  "sourceHeadTimestamp": "2026-12-09T19:29:00-07:00",
+  "uniqueProblems": 74,
+  "submissionCount": 134,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -1039,6 +1039,19 @@
           "blobSha": "26d0ee189f4f23ce484a5120b074e6b59a5c074d",
           "syncCommit": "82482d93bf3d36a62812e1d755e679ba503ce333",
           "syncedAt": "2026-10-21T20:39:13Z"
+        }
+      ]
+    },
+    {
+      "slug": "search-for-word",
+      "submissionCount": 1,
+      "submissions": [
+        {
+          "path": "Data Structures & Algorithms/search-for-word/submission-1.py",
+          "language": "py",
+          "blobSha": "364eeccdbfbad912a2a77a1c2e743769d9752282",
+          "syncCommit": "d9f04d9ea2bdb8e47cddfdb846e0ed41552e0b09",
+          "syncedAt": "2026-12-09T19:29:00-07:00"
         }
       ]
     },

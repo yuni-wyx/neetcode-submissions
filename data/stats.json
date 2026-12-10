@@ -1,14 +1,15 @@
 {
   "catalogTotal": 150,
   "catalogCovered": 67,
-  "syncedFiles": 133,
-  "syncedSlugs": 73,
+  "syncedFiles": 134,
+  "syncedSlugs": 74,
   "unmappedSlugs": [
     "combination-target-sum",
     "combination-target-sum-ii",
     "design-twitter-feed",
     "find-median-in-a-data-stream",
     "kth-largest-integer-in-a-stream",
+    "search-for-word",
     "task-scheduling"
   ],
   "categories": [
