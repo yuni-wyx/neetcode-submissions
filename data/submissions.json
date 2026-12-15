@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "5b71e5a9e3ddb3ed97d5238438d9a2c841b662f8",
-  "sourceHeadTimestamp": "2026-12-14T21:54:05-07:00",
+  "sourceCommit": "5677d5d54afabdccd66b01675584cb5a723ae59f",
+  "sourceHeadTimestamp": "2026-12-14T21:54:28-07:00",
   "uniqueProblems": 76,
-  "submissionCount": 141,
+  "submissionCount": 142,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -813,7 +813,7 @@
     },
     {
       "slug": "lru-cache",
-      "submissionCount": 2,
+      "submissionCount": 3,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/lru-cache/submission-0.py",
@@ -828,6 +828,13 @@
           "blobSha": "d7e859a1c7c33163538f4c8c329324782e08f4bd",
           "syncCommit": "5b71e5a9e3ddb3ed97d5238438d9a2c841b662f8",
           "syncedAt": "2026-12-14T21:54:05-07:00"
+        },
+        {
+          "path": "Data Structures & Algorithms/lru-cache/submission-2.py",
+          "language": "py",
+          "blobSha": "6b952f91d8d33894f0b9eb2c93de1e5b516cf726",
+          "syncCommit": "5677d5d54afabdccd66b01675584cb5a723ae59f",
+          "syncedAt": "2026-12-14T21:54:28-07:00"
         }
       ]
     },
