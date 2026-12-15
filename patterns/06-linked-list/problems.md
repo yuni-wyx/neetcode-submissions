@@ -12,6 +12,6 @@ Practice counts are documented sessions only; historical totals are unknown. Fam
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [1](../../Data%20Structures%20%26%20Algorithms/add-two-numbers) | 0 | — |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | [2](../../Data%20Structures%20%26%20Algorithms/linked-list-cycle-detection) | 0 | — |
 | 287 | [Find The Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | [2](../../Data%20Structures%20%26%20Algorithms/find-duplicate-integer) | 0 | — |
-| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | [3](../../Data%20Structures%20%26%20Algorithms/lru-cache) | 0 | — |
+| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | [4](../../Data%20Structures%20%26%20Algorithms/lru-cache) | 0 | — |
 | 23 | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | [1](../../Data%20Structures%20%26%20Algorithms/merge-k-sorted-linked-lists) | 0 | — |
 | 25 | [Reverse Nodes In K Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | [2](../../Data%20Structures%20%26%20Algorithms/reverse-nodes-in-k-group) | 0 | — |
