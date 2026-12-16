@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "73e8818426d6abfb38ced4fbaa4f3e1da181afcb",
-  "sourceHeadTimestamp": "2026-12-14T22:04:31-07:00",
+  "sourceCommit": "353523b8cada963ef61e3179677e54155c3f6b76",
+  "sourceHeadTimestamp": "2026-12-15T21:18:02-07:00",
   "uniqueProblems": 76,
-  "submissionCount": 144,
+  "submissionCount": 145,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -319,7 +319,7 @@
     },
     {
       "slug": "duplicate-integer",
-      "submissionCount": 6,
+      "submissionCount": 7,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/duplicate-integer/submission-0.py",
@@ -362,6 +362,13 @@
           "blobSha": "9bdb3720b286576b38ce9234cb12b0973ea27944",
           "syncCommit": "6ddbbd011afeb94a4334e902eb0a09a8bd4fe98e",
           "syncedAt": "2026-12-08T20:18:17-07:00"
+        },
+        {
+          "path": "Data Structures & Algorithms/duplicate-integer/submission-7.py",
+          "language": "py",
+          "blobSha": "fbdd89521b56a83a8c1f7ff9dd18997480cf4a36",
+          "syncCommit": "353523b8cada963ef61e3179677e54155c3f6b76",
+          "syncedAt": "2026-12-15T21:18:02-07:00"
         }
       ]
     },
