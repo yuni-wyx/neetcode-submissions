@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "sourceRepository": "yuni-wyx/neetcode-submissions",
   "sourceRef": "main",
-  "sourceCommit": "0ea3009c875051f1349f152398883240eb6018bf",
-  "sourceHeadTimestamp": "2026-12-16T21:33:16-07:00",
+  "sourceCommit": "8ee5af19f1c0ef18fe3f042905c90576b3287744",
+  "sourceHeadTimestamp": "2026-12-16T21:37:32-07:00",
   "uniqueProblems": 76,
-  "submissionCount": 149,
+  "submissionCount": 150,
   "problems": [
     {
       "slug": "add-two-numbers",
@@ -1074,7 +1074,7 @@
     },
     {
       "slug": "reverse-a-linked-list",
-      "submissionCount": 1,
+      "submissionCount": 2,
       "submissions": [
         {
           "path": "Data Structures & Algorithms/reverse-a-linked-list/submission-0.py",
@@ -1082,6 +1082,13 @@
           "blobSha": "459e07722882e84452e9f178a14176481f5627cf",
           "syncCommit": "82482d93bf3d36a62812e1d755e679ba503ce333",
           "syncedAt": "2026-10-21T20:39:13Z"
+        },
+        {
+          "path": "Data Structures & Algorithms/reverse-a-linked-list/submission-1.py",
+          "language": "py",
+          "blobSha": "13563117e71eb6f045bd9b852c2fe1ac6ee75d88",
+          "syncCommit": "8ee5af19f1c0ef18fe3f042905c90576b3287744",
+          "syncedAt": "2026-12-16T21:37:32-07:00"
         }
       ]
     },
